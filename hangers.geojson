@@ -110,7 +110,7 @@
                 "name": "Cyclehangar_2089",
                 "spaces": 6,
                 "type": "Estate",
-                "waiting_list": 0
+                "waiting_list": 1
             },
             "type": "Feature"
         },
@@ -357,7 +357,7 @@
                 "name": "Bikehangar_199",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -889,7 +889,7 @@
                 "name": "Cyclehangar_2071",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -1098,7 +1098,7 @@
                 "name": "Cyclehangar_2047",
                 "spaces": 6,
                 "type": "Estate",
-                "waiting_list": 0
+                "waiting_list": 1
             },
             "type": "Feature"
         },
@@ -2827,7 +2827,7 @@
                 "name": "Bikehangar_1371",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -2865,7 +2865,7 @@
                 "name": "Cyclehangar_2468",
                 "spaces": 6,
                 "type": "Estate",
-                "waiting_list": 0
+                "waiting_list": 1
             },
             "type": "Feature"
         },
@@ -2979,7 +2979,7 @@
                 "name": "Cyclehoop_2254",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 3
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -3530,7 +3530,7 @@
                 "name": "Cyclehangar_2472",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -4176,7 +4176,7 @@
                 "name": "Cyclehangar_2441",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 5
+                "waiting_list": 4
             },
             "type": "Feature"
         },
@@ -4233,7 +4233,7 @@
                 "name": "Bikehangar_1395",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 3
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -5088,7 +5088,7 @@
                 "name": "Bikehangar_H1429",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 2
+                "waiting_list": 3
             },
             "type": "Feature"
         },
@@ -5354,7 +5354,7 @@
                 "name": "Cyclehangar_2421",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 7
+                "waiting_list": 6
             },
             "type": "Feature"
         },
@@ -5487,7 +5487,7 @@
                 "name": "Bikehangar_H1418",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 2
+                "waiting_list": 3
             },
             "type": "Feature"
         },
@@ -5848,7 +5848,7 @@
                 "name": "Cyclehangar_2884",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 4
+                "waiting_list": 3
             },
             "type": "Feature"
         },
@@ -5950,6 +5950,25 @@
         {
             "geometry": {
                 "coordinates": [
+                    -0.04717308983273938,
+                    51.539501265782064
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:17:33",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2887",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
                     -0.06269582295260534,
                     51.53579382289752
                 ],
@@ -5969,6 +5988,25 @@
         {
             "geometry": {
                 "coordinates": [
+                    -0.07566477032688113,
+                    51.55506805885125
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:18:56",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2888",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
                     -0.03948449037466162,
                     51.55115020047759
                 ],
@@ -5982,6 +6020,25 @@
                 "spaces": 6,
                 "type": "Residential",
                 "waiting_list": 6
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    -0.07110346866588202,
+                    51.55490995474753
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:21:07",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2889",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -6285,7 +6342,7 @@
                 "name": "Bikehangar_982",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 7
+                "waiting_list": 8
             },
             "type": "Feature"
         },
@@ -6330,6 +6387,25 @@
         {
             "geometry": {
                 "coordinates": [
+                    -0.06986510256368206,
+                    51.563435459445316
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:32:17",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2895",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
                     -0.04935277297656171,
                     51.53632400589126
                 ],
@@ -6349,6 +6425,25 @@
         {
             "geometry": {
                 "coordinates": [
+                    -0.03551374721024558,
+                    51.546200264985
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:33:47",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2896",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
                     -0.04782161320258638,
                     51.5355842121009
                 ],
@@ -6359,6 +6454,25 @@
                 "created": "2024-10-01T13:14:16",
                 "end_of_life": "2034-01-10T00:00:00",
                 "name": "Cyclehangar_2413",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    -0.07499147749530266,
+                    51.564504736973845
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:35:15",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2897",
                 "spaces": 6,
                 "type": "Residential",
                 "waiting_list": 0
@@ -6387,6 +6501,25 @@
         {
             "geometry": {
                 "coordinates": [
+                    -0.04425591820424302,
+                    51.53879962729269
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:36:45",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2898",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
                     -0.07967417112047315,
                     51.53726934809447
                 ],
@@ -6406,6 +6539,25 @@
         {
             "geometry": {
                 "coordinates": [
+                    -0.07371590846949516,
+                    51.55030747914711
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:39:01",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2899",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
                     -0.07922537816619979,
                     51.555724404203886
                 ],
@@ -6418,7 +6570,7 @@
                 "name": "Cyclehangar_2416",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 3
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -6463,6 +6615,82 @@
         {
             "geometry": {
                 "coordinates": [
+                    -0.07846605354276903,
+                    51.55374179663605
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:22:35",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2890",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    -0.07258879637967652,
+                    51.55367510503501
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:24:39",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2891",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    -0.08659261076016378,
+                    51.55663727425227
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:28:00",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2892",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    -0.07259456596884206,
+                    51.54072030598971
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:29:12",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2893",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
                     -0.07706502963114303,
                     51.56053676799925
                 ],
@@ -6476,6 +6704,25 @@
                 "spaces": 6,
                 "type": "Residential",
                 "waiting_list": 2
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    -0.0662746608966529,
+                    51.544020622294795
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:31:01",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2894",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -6760,7 +7007,7 @@
                 "name": "Cyclehangar_2861",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 5
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -6874,7 +7121,7 @@
                 "name": "Cyclehangar_2873",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 4
+                "waiting_list": 3
             },
             "type": "Feature"
         },
@@ -8565,7 +8812,7 @@
                 "name": "Bikehangar_903",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 5
+                "waiting_list": 6
             },
             "type": "Feature"
         },
@@ -9154,7 +9401,7 @@
                 "name": "Cyclehangar_2190",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 8
+                "waiting_list": 9
             },
             "type": "Feature"
         },
@@ -9173,7 +9420,7 @@
                 "name": "Cyclehangar_2191",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 3
+                "waiting_list": 4
             },
             "type": "Feature"
         },
@@ -9211,7 +9458,7 @@
                 "name": "Cyclehangar_2193",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 3
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -11149,7 +11396,7 @@
                 "name": "Bikehangar_478",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 4
+                "waiting_list": 5
             },
             "type": "Feature"
         },
@@ -11339,7 +11586,7 @@
                 "name": "Bikehangar_1497",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 8
+                "waiting_list": 7
             },
             "type": "Feature"
         },
@@ -11377,7 +11624,7 @@
                 "name": "Bikehangar_1498",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 2
+                "waiting_list": 1
             },
             "type": "Feature"
         },
@@ -11586,7 +11833,7 @@
                 "name": "Bikehangar_1494",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 3
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -13657,7 +13904,7 @@
                 "name": "Bikehangar_440",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 3
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -14132,7 +14379,7 @@
                 "name": "Bikehangar_458",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -15101,7 +15348,7 @@
                 "name": "Cyclehangar_2504",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 3
+                "waiting_list": 4
             },
             "type": "Feature"
         },
@@ -15139,7 +15386,7 @@
                 "name": "Cyclehangar_2506",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 2
+                "waiting_list": 3
             },
             "type": "Feature"
         },
@@ -15937,7 +16184,7 @@
                 "name": "Bikehangar_1518",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -17191,7 +17438,7 @@
                 "name": "Bikehangar_1572",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 5
+                "waiting_list": 4
             },
             "type": "Feature"
         },
@@ -17381,7 +17628,7 @@
                 "name": "Bikehangar_1564",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -17495,7 +17742,7 @@
                 "name": "Bikehangar_1556",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -17515,6 +17762,44 @@
                 "spaces": 6,
                 "type": "Residential",
                 "waiting_list": 12
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    -0.06868840756874306,
+                    51.56377562771337
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:41:21",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2900",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
+            },
+            "type": "Feature"
+        },
+        {
+            "geometry": {
+                "coordinates": [
+                    -0.043518490970313906,
+                    51.53799974296726
+                ],
+                "type": "Point"
+            },
+            "properties": {
+                "cost_per_year": 55.0,
+                "created": "2026-12-10T13:42:16",
+                "end_of_life": "2036-10-12T00:00:00",
+                "name": "Cyclehangar_2901",
+                "spaces": 6,
+                "type": "Residential",
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -17609,7 +17894,7 @@
                 "name": "Bikehangar_813",
                 "spaces": 6,
                 "type": "Estate",
-                "waiting_list": 1
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -17856,7 +18141,7 @@
                 "name": "Cyclehangar_2280",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -17913,7 +18198,7 @@
                 "name": "Bikehangar_388",
                 "spaces": 6,
                 "type": "Estate",
-                "waiting_list": 0
+                "waiting_list": 1
             },
             "type": "Feature"
         },
@@ -18236,7 +18521,7 @@
                 "name": "Cyclehangar_2292",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 4
+                "waiting_list": 3
             },
             "type": "Feature"
         },
@@ -19300,7 +19585,7 @@
                 "name": "Cyclehangar_2227",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -20060,7 +20345,7 @@
                 "name": "Cyclehangar_2689",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 2
+                "waiting_list": 1
             },
             "type": "Feature"
         },
@@ -20459,7 +20744,7 @@
                 "name": "Bikehangar_304",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 5
+                "waiting_list": 6
             },
             "type": "Feature"
         },
@@ -20478,7 +20763,7 @@
                 "name": "Bikehangar_788",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 6
+                "waiting_list": 5
             },
             "type": "Feature"
         },
@@ -20535,7 +20820,7 @@
                 "name": "Bikehangar_303",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -20763,7 +21048,7 @@
                 "name": "Cyclehangar_2219",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 5
+                "waiting_list": 4
             },
             "type": "Feature"
         },
@@ -21846,7 +22131,7 @@
                 "name": "Cyclehangar_2641",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -22169,7 +22454,7 @@
                 "name": "Cyclehangar_2657",
                 "spaces": 6,
                 "type": "Estate",
-                "waiting_list": 1
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -23043,7 +23328,7 @@
                 "name": "Cyclehangar_2635",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 3
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -23841,7 +24126,7 @@
                 "name": "Bikehangar_1665",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 2
             },
             "type": "Feature"
         },
@@ -25228,7 +25513,7 @@
                 "name": "Bikehangar_287",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 2
+                "waiting_list": 1
             },
             "type": "Feature"
         },
@@ -25323,7 +25608,7 @@
                 "name": "Cyclehangar_2395",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 1
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -25418,7 +25703,7 @@
                 "name": "Cyclehangar_2390",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 2
+                "waiting_list": 3
             },
             "type": "Feature"
         },
@@ -25551,7 +25836,7 @@
                 "name": "Cyclehangar_2362",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 4
+                "waiting_list": 3
             },
             "type": "Feature"
         },
@@ -25570,7 +25855,7 @@
                 "name": "Cyclehangar_2363",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 3
+                "waiting_list": 4
             },
             "type": "Feature"
         },
@@ -25589,7 +25874,7 @@
                 "name": "Cyclehangar_2364",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 6
+                "waiting_list": 7
             },
             "type": "Feature"
         },
@@ -27546,7 +27831,7 @@
                 "name": "Cyclehangar_2312",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 5
+                "waiting_list": 4
             },
             "type": "Feature"
         },
@@ -28553,7 +28838,7 @@
                 "name": "Cyclehangar_2753",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 2
+                "waiting_list": 0
             },
             "type": "Feature"
         },
@@ -29237,7 +29522,7 @@
                 "name": "Cyclehangar_2704",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 4
+                "waiting_list": 3
             },
             "type": "Feature"
         },
@@ -29408,7 +29693,7 @@
                 "name": "Cyclehangar_2707",
                 "spaces": 6,
                 "type": "Residential",
-                "waiting_list": 2
+                "waiting_list": 1
             },
             "type": "Feature"
         },
