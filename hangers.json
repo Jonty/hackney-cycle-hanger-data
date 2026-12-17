@@ -1592,7 +1592,7 @@
             "spaces": 6,
             "street": "Amhurst Road",
             "street_usrn": 20900062,
-            "waiting_list": 0
+            "waiting_list": 1
         },
         "Bikehangar_1376": {
             "auto_offer_spaces": true,
@@ -1707,7 +1707,7 @@
             "spaces": 6,
             "street": "St Philips Road",
             "street_usrn": 20900961,
-            "waiting_list": 3
+            "waiting_list": 2
         },
         "Bikehangar_1382": {
             "auto_offer_spaces": true,
@@ -2238,7 +2238,7 @@
             "spaces": 6,
             "street": "NEW NORTH ROAD",
             "street_usrn": 20900735,
-            "waiting_list": 1
+            "waiting_list": 0
         },
         "Bikehangar_1447": {
             "auto_offer_spaces": true,
@@ -3466,7 +3466,7 @@
             "spaces": 6,
             "street": "LAWFORD ROAD",
             "street_usrn": 20900600,
-            "waiting_list": 4
+            "waiting_list": 5
         },
         "Bikehangar_1512": {
             "auto_offer_spaces": true,
@@ -3675,7 +3675,7 @@
             "spaces": 6,
             "street": "MAPLEDENE ROAD",
             "street_usrn": 20901536,
-            "waiting_list": 3
+            "waiting_list": 4
         },
         "Bikehangar_1523": {
             "auto_offer_spaces": true,
@@ -4416,7 +4416,7 @@
             "spaces": 6,
             "street": "GLIDDON DRIVE",
             "street_usrn": 20901868,
-            "waiting_list": 2
+            "waiting_list": 1
         },
         "Bikehangar_1562": {
             "auto_offer_spaces": true,
@@ -4872,7 +4872,7 @@
             "spaces": 6,
             "street": "ELEANOR ROAD (NORTH)",
             "street_usrn": 20900375,
-            "waiting_list": 1
+            "waiting_list": 0
         },
         "Bikehangar_1587": {
             "actual_end_of_life": "2022-06-15",
@@ -6133,7 +6133,7 @@
             "spaces": 6,
             "street": "DIGBY CRESCENT",
             "street_usrn": 20900330,
-            "waiting_list": 0
+            "waiting_list": 1
         },
         "Bikehangar_1658": {
             "auto_offer_spaces": true,
@@ -6284,7 +6284,7 @@
             "maintenance_key": "02AA60",
             "spaces": 6,
             "street": "FARLEIGH ROAD",
-            "waiting_list": 2
+            "waiting_list": 1
         },
         "Bikehangar_1666": {
             "auto_offer_spaces": true,
@@ -8002,7 +8002,7 @@
             "spaces": 6,
             "street": "Palatine Road",
             "street_usrn": 20900783,
-            "waiting_list": 2
+            "waiting_list": 4
         },
         "Bikehangar_263": {
             "auto_offer_spaces": true,
@@ -8211,7 +8211,7 @@
             "spaces": 6,
             "street": "SPRINGDALE ROAD",
             "street_usrn": 20900945,
-            "waiting_list": 7
+            "waiting_list": 6
         },
         "Bikehangar_305": {
             "auto_offer_spaces": true,
@@ -9557,7 +9557,7 @@
             "spaces": 6,
             "street": "Portland Rise",
             "street_usrn": 20900814,
-            "waiting_list": 0
+            "waiting_list": 3
         },
         "Bikehangar_424": {
             "auto_offer_spaces": true,
@@ -9957,7 +9957,7 @@
             "spaces": 6,
             "street": "MURRAY GROVE",
             "street_usrn": 20900720,
-            "waiting_list": 3
+            "waiting_list": 2
         },
         "Bikehangar_446": {
             "auto_offer_spaces": true,
@@ -10223,7 +10223,7 @@
             "spaces": 6,
             "street": "ALLERTON ROAD",
             "street_usrn": 20900056,
-            "waiting_list": 3
+            "waiting_list": 4
         },
         "Bikehangar_461": {
             "auto_offer_spaces": true,
@@ -12967,7 +12967,7 @@
             "spaces": 6,
             "street": "QUEEN ELIZABETHS WALK",
             "street_usrn": 20900833,
-            "waiting_list": 1
+            "waiting_list": 2
         },
         "Bikehangar_H1425": {
             "auto_offer_spaces": true,
@@ -13176,7 +13176,7 @@
             "spaces": 6,
             "street": "CLIFDEN ROAD",
             "street_usrn": 20900254,
-            "waiting_list": 2
+            "waiting_list": 1
         },
         "Bikehangar_H1436": {
             "auto_offer_spaces": true,
@@ -15988,7 +15988,7 @@
             "maintenance_key": "H527960",
             "spaces": 6,
             "street": "MAPLEDENE ROAD",
-            "waiting_list": 2
+            "waiting_list": 3
         },
         "Cyclehangar_2160": {
             "auto_offer_spaces": true,
@@ -16452,7 +16452,7 @@
             "spaces": 6,
             "street": "QUEEN ELIZABETHS WALK",
             "street_usrn": 20900833,
-            "waiting_list": 1
+            "waiting_list": 2
         },
         "Cyclehangar_2185": {
             "auto_offer_spaces": true,
@@ -16489,7 +16489,7 @@
             "maintenance_key": "H565670",
             "spaces": 6,
             "street": "ALEXANDRA GROVE",
-            "waiting_list": 2
+            "waiting_list": 4
         },
         "Cyclehangar_2187": {
             "auto_offer_spaces": true,
@@ -19609,7 +19609,7 @@
             "maintenance_key": "H566141",
             "spaces": 6,
             "street": "PALATINE ROAD",
-            "waiting_list": 1
+            "waiting_list": 4
         },
         "Cyclehangar_2389": {
             "auto_offer_spaces": true,
@@ -20559,7 +20559,7 @@
             "spaces": 6,
             "street": "BRENTHOUSE ROAD",
             "street_usrn": 20900165,
-            "waiting_list": 1
+            "waiting_list": 0
         },
         "Cyclehangar_2441": {
             "auto_offer_spaces": true,
@@ -20596,7 +20596,7 @@
             "spaces": 6,
             "street": "FOULDEN ROAD",
             "street_usrn": 20900420,
-            "waiting_list": 2
+            "waiting_list": 3
         },
         "Cyclehangar_2443": {
             "auto_offer_spaces": true,
@@ -21720,7 +21720,7 @@
             "spaces": 6,
             "street": "ICKBURGH ROAD",
             "street_usrn": 20900546,
-            "waiting_list": 4
+            "waiting_list": 3
         },
         "Cyclehangar_2505": {
             "auto_offer_spaces": true,
@@ -22712,7 +22712,7 @@
             "maintenance_key": "T63203",
             "spaces": 6,
             "street": "PALATINE ROAD",
-            "waiting_list": 1
+            "waiting_list": 0
         },
         "Cyclehangar_2559": {
             "auto_offer_spaces": true,
@@ -23131,7 +23131,7 @@
             "maintenance_key": "T63023",
             "spaces": 6,
             "street": "ALBION DRIVE",
-            "waiting_list": 1
+            "waiting_list": 2
         },
         "Cyclehangar_2582": {
             "auto_offer_spaces": true,
@@ -23331,7 +23331,7 @@
             "maintenance_key": "T63189",
             "spaces": 6,
             "street": "ALBION ROAD",
-            "waiting_list": 3
+            "waiting_list": 2
         },
         "Cyclehangar_2593": {
             "auto_offer_spaces": true,
@@ -24934,7 +24934,7 @@
             "maintenance_key": "T63264",
             "spaces": 6,
             "street": "ADOLPHUS ROAD",
-            "waiting_list": 0
+            "waiting_list": 2
         },
         "Cyclehangar_2681": {
             "auto_offer_spaces": true,
@@ -26846,7 +26846,7 @@
             "maintenance_key": "T62877",
             "spaces": 6,
             "street": "YORKTON STREET",
-            "waiting_list": 3
+            "waiting_list": 2
         },
         "Cyclehangar_2785": {
             "auto_offer_spaces": true,
@@ -27520,7 +27520,7 @@
             "maintenance_key": "T63581",
             "spaces": 6,
             "street": "LENTHALL ROAD",
-            "waiting_list": 1
+            "waiting_list": 0
         },
         "Cyclehangar_2822": {
             "auto_offer_spaces": true,
@@ -27955,7 +27955,7 @@
             "maintenance_key": "T63632",
             "spaces": 6,
             "street": "PARKHOLME ROAD",
-            "waiting_list": 5
+            "waiting_list": 4
         },
         "Cyclehangar_2846": {
             "auto_offer_spaces": true,
@@ -28010,7 +28010,7 @@
             "maintenance_key": "T63615",
             "spaces": 6,
             "street": "MILL ROW",
-            "waiting_list": 4
+            "waiting_list": 3
         },
         "Cyclehangar_2849": {
             "auto_offer_spaces": true,
@@ -28082,7 +28082,7 @@
             "maintenance_key": "T63566",
             "spaces": 6,
             "street": "POWERSCROFT ROAD",
-            "waiting_list": 4
+            "waiting_list": 2
         },
         "Cyclehangar_2853": {
             "auto_offer_spaces": true,
@@ -28138,7 +28138,7 @@
             "spaces": 6,
             "street": "LONDON LANE",
             "street_usrn": 20900633,
-            "waiting_list": 3
+            "waiting_list": 1
         },
         "Cyclehangar_2856": {
             "auto_offer_spaces": true,
@@ -28210,7 +28210,7 @@
             "maintenance_key": "T63622",
             "spaces": 6,
             "street": "VICTORIAN GROVE",
-            "waiting_list": 7
+            "waiting_list": 5
         },
         "Cyclehangar_2860": {
             "auto_offer_spaces": true,
@@ -28265,7 +28265,7 @@
             "maintenance_key": "T63571",
             "spaces": 6,
             "street": "ROYAL OAK ROAD",
-            "waiting_list": 4
+            "waiting_list": 2
         },
         "Cyclehangar_2863": {
             "auto_offer_spaces": true,
@@ -28301,7 +28301,7 @@
             "maintenance_key": "T63612",
             "spaces": 6,
             "street": "MAPLEDENE ROAD",
-            "waiting_list": 2
+            "waiting_list": 1
         },
         "Cyclehangar_2865": {
             "auto_offer_spaces": true,
@@ -28356,7 +28356,7 @@
             "spaces": 6,
             "street": "MAYOLA ROAD",
             "street_usrn": 20900676,
-            "waiting_list": 2
+            "waiting_list": 1
         },
         "Cyclehangar_2868": {
             "auto_offer_spaces": true,
@@ -28393,7 +28393,7 @@
             "spaces": 6,
             "street": "PALATINE ROAD",
             "street_usrn": 20900783,
-            "waiting_list": 1
+            "waiting_list": 0
         },
         "Cyclehangar_2870": {
             "auto_offer_spaces": true,
@@ -28447,7 +28447,7 @@
             "maintenance_key": "T62996",
             "spaces": 6,
             "street": "TOTTENHAM ROAD",
-            "waiting_list": 3
+            "waiting_list": 1
         },
         "Cyclehangar_2873": {
             "auto_offer_spaces": true,
@@ -28687,7 +28687,7 @@
             "maintenance_key": "T63122",
             "spaces": 6,
             "street": "CHARNOCK ROAD",
-            "waiting_list": 5
+            "waiting_list": 6
         },
         "Cyclehangar_2886": {
             "actual_end_of_life": "2026-11-26",
@@ -29086,7 +29086,7 @@
             "spaces": 6,
             "street": "FOULDEN ROAD",
             "street_usrn": 20900420,
-            "waiting_list": 4
+            "waiting_list": 5
         },
         "Cyclehoop_2239": {
             "auto_offer_spaces": true,
